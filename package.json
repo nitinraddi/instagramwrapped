@@ -1,0 +1,44 @@
+{
+  "name": "instagram-wrapped-local",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "test": "vitest run",
+    "smoke": "playwright test",
+    "preview": "vite preview",
+    "audit:ui": "node audit.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^5.3.1",
+    "@fontsource-variable/space-grotesk": "^5.3.1",
+    "@fontsource/grand-hotel": "^5.3.1",
+    "@fontsource/permanent-marker": "^5.3.1",
+    "@playwright/test": "^1.66.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/d3-force": "^3.0.10",
+    "@types/matter-js": "^0.20.2",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^5.2.0",
+    "@zip.js/zip.js": "^2.27.0",
+    "d3-force": "^3.0.1",
+    "framer-motion": "^15.0.3",
+    "gsap": "^3.15.1",
+    "lucide-react": "^1.94.0",
+    "matter-js": "^0.20.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8",
+    "vitest": "^4.1.12"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "prettier": "^3.10.3"
+  }
+}
