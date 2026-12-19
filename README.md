@@ -1,6 +1,8 @@
 # Instagram Wrapped 2026
 
-A local, independent year-in-review app. It runs in the browser and has no account, upload service, analytics or remote font requests. The 33-card demo uses seeded synthetic activity. A personal story includes only the cards supported by the import.
+A local, independent year-in-review app. Instagram archives are processed in the browser and are never uploaded. The Vercel deployment includes Vercel Web Analytics for website usage metrics; it does not receive imported archive contents. The app has no account or remote font requests. The 33-card demo uses seeded synthetic activity. A personal story includes only the cards supported by the import.
+
+To collect and view metrics, enable **Web Analytics** for the project in the Vercel dashboard.
 
 ## Start
 
